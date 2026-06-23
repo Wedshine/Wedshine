@@ -1,3 +1,0 @@
-# Wedshine
-# Wedshine
-# Wedshine

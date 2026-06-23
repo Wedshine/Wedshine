@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wed Shine — Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#" id="nav-logo"></a>
+  <ul class="nav-links">
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="hero">
+  <div class="hero-bg" id="hero-bg"></div>
+  <div class="hero-content">
+    <p class="hero-tag" id="hero-tag"></p>
+    <h1 class="hero-title" id="hero-title"></h1>
+    <p class="hero-sub" id="hero-sub"></p>
+    <a href="#portfolio" class="btn">
+      View Portfolio
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M5 12h14M12 5l7 7-7 7"/>
+      </svg>
+    </a>
+  </div>
+</section>
+
+<section id="portfolio">
+  <p class="section-label">Selected Work</p>
+  <h2 class="section-title">Portfolio</h2>
+  <p class="section-sub">A curated selection of moments — portraits, weddings, and commercial work.</p>
+  <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter portfolio"></div>
+  <div class="masonry" id="masonry-grid"></div>
+</section>
+
+<section id="about" class="about-section">
+  <p class="section-label">My Story</p>
+  <h2 class="section-title">About Me</h2>
+  <div class="about-grid">
+    <div class="about-img-wrap" id="about-img-wrap">
+      <img id="about-img" src="" alt="Shinu — Photographer">
+    </div>
+    <div>
+      <p class="section-sub about-bio">
+        Born and raised in Kerala, I fell in love with the art of photography while documenting my family's travels.
+        I moved to Bangalore four years ago and the city's contradictions — its quiet gardens and roaring tech pulse —
+        became my muse.<br><br>
+        I shoot with natural light whenever possible. I believe the best photographs aren't taken —
+        they're waited for. A patient eye is my most important piece of equipment.
+      </p>
+      <div class="about-stats" id="about-stats"></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <p class="section-label">What I Offer</p>
+  <h2 class="section-title">Services</h2>
+  <p class="section-sub">Every package is a starting point. Let's talk about what you need.</p>
+  <div class="services-grid" id="services-grid"></div>
+</section>
+
+<section class="testimonials">
+  <p class="section-label">Kind Words</p>
+  <h2 class="section-title">Client Stories</h2>
+  <div class="testimonial-grid" id="testimonial-grid"></div>
+</section>
+
+<section id="contact">
+  <p class="section-label">Let's Connect</p>
+  <h2 class="section-title">Book a Session</h2>
+  <div class="contact-inner">
+    <div class="contact-info">
+      <p>Available for weddings, portraits, brand projects, and commercial assignments across Bangalore and South India.</p>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Koramangala, Bangalore — 560034</span>
+      </div>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012.18 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.1a16 16 0 006 6l.46-.46a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        <span>+91 98450 00000</span>
+      </div>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>hello@shinu.photo</span>
+      </div>
+      <div class="contact-detail">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <span>@shinu.photo</span>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form" novalidate>
+      <div class="input-row">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+      <select name="shoot-type" required>
+        <option value="" disabled selected>Type of Shoot</option>
+        <option>Wedding / Sangeet</option>
+        <option>Portrait / Headshot</option>
+        <option>Commercial / Brand</option>
+        <option>Other</option>
+      </select>
+      <input type="text" name="date" placeholder="Preferred Date / Month">
+      <textarea name="message" placeholder="Tell me about your vision…"></textarea>
+      <button type="submit" class="submit-btn">Send Enquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo" id="footer-logo"></span>
+  <span class="footer-copy">© 2025 · All rights reserved</span>
+  <div class="social-links">
+    <a href="#" rel="noopener">Instagram</a>
+
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous image">&#8592;</button>
+  <img class="lightbox-img" id="lb-img" src="" alt="">
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Next image">&#8594;</button>
+  <button class="lb-btn lightbox-close" id="lb-close" aria-label="Close">&#10005;</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

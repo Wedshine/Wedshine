@@ -19,20 +19,45 @@ const CONFIG = {
 
   // category values drive the filter buttons automatically
   images: [
-    { src: "IMG/img1.jpeg",  alt: "Portrait in golden light", caption: "Golden Hour Portrait",  category: "portrait"   },
-    { src: "IMG/img2.jpeg",  alt: "Bridal detail shot",       caption: "Bridal Elegance",        category: "wedding"    },
-    { src: "IMG/img3.jpeg",  alt: "Commercial landscape",     caption: "Coorg Mist",             category: "commercial" },
-    { src: "IMG/img4.jpeg",  alt: "Wedding ceremony",         caption: "Sacred Vows",            category: "wedding"    },
-    { src: "IMG/img5.jpeg",  alt: "Street portrait",          caption: "Cubbon Park Morning",    category: "portrait"   },
-    { src: "IMG/img6.jpeg",  alt: "Misty hills",              caption: "Chikmagalur Trails",     category: "commercial" },
-    { src: "IMG/img7.jpeg",  alt: "Portrait study",           caption: "Natural Light Study",    category: "portrait"   },
-    { src: "IMG/img33.jpeg", alt: "Wedding couple",           caption: "The First Look",         category: "wedding"    },
-    { src: "IMG/img9.jpeg",  alt: "Commercial shoot",         caption: "Hampi Silhouettes",      category: "commercial" },
-    { src: "IMG/img10.jpeg", alt: "Commercial shoot",         caption: "Hampi Silhouettes",      category: "commercial" },
-    { src: "IMG/img15.jpeg", alt: "Commercial shoot",         caption: "Hampi Silhouettes",      category: "commercial" },
-    { src: "IMG/img16.jpeg", alt: "Commercial shoot",         caption: "Hampi Silhouettes",      category: "commercial" },
-    { src: "IMG/img17.jpeg", alt: "Commercial shoot",         caption: "Hampi Silhouettes",      category: "commercial" },
-    { src: "IMG/img18.jpeg", alt: "Commercial shoot",         caption: "Hampi Silhouettes",      category: "Outdoor" },
+    { src: "IMG/img2.jpeg",  caption: "",category: "Bride" },
+    { src: "IMG/img3.jpeg",  caption: "",category: "Group" },
+    { src: "IMG/img1.jpeg",  caption: "",category: "Couple" },
+    { src: "IMG/img4.jpeg",  caption: "",category: "Bride" },
+    { src: "IMG/img5.jpeg",  caption: "",category: "Bride" },
+    { src: "IMG/img6.jpeg",  caption: "",category: "Bride" },
+    { src: "IMG/img7.jpeg",  caption: "",category: "Group" },
+    { src: "IMG/img9.jpeg",  caption: "",category: "Group" },
+    { src: "IMG/img10.jpeg", caption: "",category: "Group" },
+    { src: "IMG/img11.jpeg", caption: "",category: "Group" },
+    // { src: "IMG/img12.jpeg", caption: "",category: "" },
+    { src: "IMG/img13.jpeg", caption: "",category: "Couple" },
+    { src: "IMG/img14.jpeg", caption: "",category: "" },
+    { src: "IMG/img15.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img16.jpeg", caption: "",category: "" },
+    { src: "IMG/img17.jpeg", caption: "",category: "" },
+    { src: "IMG/img18.jpeg", caption: "",category: "" },
+    { src: "IMG/img19.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img20.jpeg", caption: "",category: "Couple" },
+    { src: "IMG/img21.jpeg", caption: "",category: "Candid" },
+    { src: "IMG/img22.jpeg", caption: "",category: "" },
+    { src: "IMG/img23.jpeg", caption: "",category: "" },
+    // { src: "IMG/img24.jpeg", caption: "",category: "" },
+    { src: "IMG/img25.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img26.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img27.jpeg", caption: "",category: "Candid" },
+    { src: "IMG/img28.jpeg", caption: "",category: "Group" },
+    { src: "IMG/img29.jpeg", caption: "",category: "Candid" },
+    { src: "IMG/img30.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img31.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img32.jpeg", caption: "",category: "Group" },
+    { src: "IMG/img33.jpeg", caption: "",category: "Candid" },
+    { src: "IMG/img34.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img35.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img36.jpeg", caption: "",category: "" },
+    { src: "IMG/img37.jpeg", caption: "",category: "" },
+    { src: "IMG/img38.jpeg", caption: "",category: "Bride" },
+    { src: "IMG/img39.jpeg", caption: "",category: "Couple" },
+    { src: "IMG/img40.jpeg", caption: "",category: "Bride" },
   ],
 
   services: [
@@ -50,19 +75,19 @@ const CONFIG = {
 
   testimonials: [
     {
-      text: "Shinu has an incredible eye for light and emotion. Our wedding album is something we'll cherish for a lifetime. Every photo tells a story.",
-      name: "Ananya & Karthik",
+      text: "Shinu has an incredible eye for light and emotion. Our wedding album is something we'll cherish for a lifetime. Every photo tells a story. So lucky to have you dear.",
+      name: "Safna & Shajahan",
       role: "Wedding Clients, Koramangala",
     },
     {
-      text: "She completely transformed our brand visuals. Professional, creative, and incredibly easy to work with. The images doubled our inquiry rate.",
-      name: "Meghna Sharma",
-      role: "Founder, Studio Bloom",
+      text: "Wedshine was introdued to me by my bestfriend, im a shy person but its very easy to be around her and i have got a lot of amazing photos , thank you so so much ♥",
+      name: "Rehna fathima",
+      role: "Wedding Client, Kozhikode ",
     },
     {
-      text: "My LinkedIn headshots got me three callbacks within a week. Shinu made me feel so comfortable during the shoot. Highly recommended!",
-      name: "Rajesh Venkataraman",
-      role: "Senior Consultant, Bengaluru",
+      text: "She completely transformed our brand visuals. Professional, creative, and incredibly easy to work with. Our jewllery identity had a new shine 😜",
+      name: "Prashant Prabhakaran",
+      role: "Jewelery owner, Kochi",
     },
   ],
 };
@@ -134,7 +159,7 @@ let currentIndex   = 0;
 
 // Filter buttons — derived from unique categories in CONFIG.images
 const filterBar   = $('filter-bar');
-const allCats     = ['all', ...new Set(CONFIG.images.map(img => img.category))];
+const allCats     = ['all', ...new Set(CONFIG.images.map(img => img.category).filter(Boolean))];
 
 allCats.forEach(cat => {
   const btn = document.createElement('button');
@@ -217,29 +242,7 @@ document.addEventListener('keydown', e => {
 });
 
 
-// ── CONTACT FORM ──
 
-$('contact-form').addEventListener('submit', e => {
-  e.preventDefault();
-  const form = e.target;
-  const btn  = form.querySelector('.submit-btn');
-  const data = Object.fromEntries(new FormData(form));
-
-  // Basic client-side guard
-  if (!data.name.trim() || !data.email.trim()) return;
-
-  btn.disabled    = true;
-  btn.textContent = 'Sending…';
-
-  // TODO: replace with your actual form endpoint (Netlify Forms, Formspree, etc.)
-  // For now, simulate and reset
-  setTimeout(() => {
-    form.reset();
-    btn.disabled    = false;
-    btn.textContent = 'Send Enquiry';
-    alert('Thank you! I ll be in touch soon.');
-  }, 1000);
-});
 
 
 // ── HERO ──
